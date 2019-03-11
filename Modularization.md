@@ -1,4 +1,4 @@
-Assuming we can always produce stable XSD outputs from metaschema sources, the schema modularization question affects us only internally. As long as others are not writing or modifying metaschemas, they do not need to use metaschema modules. So how to modularize metaschemas can be decoupled from maintenance of catalog and profile schemas.
+Assuming we can always produce stable XSD outputs from metaschema sources, the schema modularization question affects us only internally. Only if others are writing or modifying metaschemas, do they need to understand the mechanism we decide for metaschema modularity. So how to modularize metaschemas can be decoupled from maintenance of catalog and profile schemas.
 
 The question of modularity is actually not the same question as to whether / how users can extend OSCAL. To write a new metaschema implicitly means to write a new kind of OSCAL not just to "add in" to an old one. (Of course this is true of other metaschema techs as well, for example there is nothing to say an ODD-defined schema should be TEI like at all.) However, the two questions -- modularization and extensibility -- are naturally tied together for practical purposes.
 
@@ -11,9 +11,8 @@ The question of whether to support (even nominally) a "bucket-of-ANY" element, e
 Another option: to recommending using a different tag set (DITA?) for the problem, then map into OSCAL. You get all the power of OSCAL at the boundary, while (as always) you can do what you need, inside.
 
 So:
- * recommend extension by restriction ('creative adaptation') not accretion
+ * recommend extension by restriction ('creative adaptation') not accretion (add new stuff)
  * Provide an ANY bucket only in a loose version
  * Assume transformations are easy, not difficult; what is difficult is design, analysis, fitness to business process, communication, setting expectations
-    * among other things, this means OSCAL could be coordinated with external vocabularies including DITA or NISO STS vocabularies
-a small player may not wish to do this but a large organization with a publishing arm may see advantages to this, in other words OSCAL could be a spin-off from another system
+    * among other things, this means OSCAL could be coordinated with external vocabularies including DITA or NISO STS vocabularies - a small player may not wish to do this but a large organization with a publishing arm may see advantages to this, in other words OSCAL could be a spin-off or derivative from another system
 
